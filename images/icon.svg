@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+    <rect width="128" height="128" rx="28" fill="#1E1E1E"/>
+    <rect x="14" y="14" width="100" height="100" rx="20" fill="#2D2D30"/>
+    <!-- Markdown Logo representing the core -->
+    <path d="M28 88V40h15.5l11.5 15.5L66.5 40H82v48H69.5V54.5L55 74.5L40.5 54.5V88H28z" fill="#4DAAFB"/>
+    <!-- PDF Badge representing the export -->
+    <rect x="70" y="70" width="38" height="24" rx="6" fill="#E51400"/>
+    <text x="89" y="87" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" text-anchor="middle">PDF</text>
+</svg>
